@@ -1,0 +1,2 @@
+# Cloud-Based-Intelligent-Examination-Auto-Grading-Platform
+Cloud-Based Intelligent Examination &amp; Auto-Grading Platform is a cloud-based smart examination system designed to automate and simplify the entire exam process, including exam creation, proctoring, evaluation, and performance analysis. The platform enables students to take exams from anywhere while ensuring security, scalability, and efficiency.
